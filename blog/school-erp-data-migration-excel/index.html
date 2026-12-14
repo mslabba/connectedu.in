@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PDDRVMHG');</script>
+    <!-- End Google Tag Manager -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17526502385"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'AW-17526502385');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School ERP Data Migration from Excel: Checklist | ConnectEdu</title>
+    <meta name="title" content="School ERP Data Migration from Excel: Checklist | ConnectEdu">
+    <meta name="description" content="Move school data from Excel and registers to an ERP: what to migrate or archive, cleaning rules, opening fee balances, a trial import and a cut-over plan.">
+    <meta name="keywords" content="school ERP data migration, migrate school records to ERP, Excel to school ERP, school ERP implementation India, school data cleaning, opening fee balances, ConnectEdu">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://connectedu.in/blog/school-erp-data-migration-excel/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://connectedu.in/blog/school-erp-data-migration-excel/">
+    <meta property="og:title" content="School ERP Data Migration from Excel: Checklist | ConnectEdu">
+    <meta property="og:description" content="Move school data from Excel and registers to an ERP: what to migrate or archive, cleaning rules, opening fee balances, a trial import and a cut-over plan.">
+    <meta property="og:image" content="https://connectedu.in/assets/images/school-erp-data-migration-excel.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="School ERP Data Migration from Excel: Checklist | ConnectEdu">
+    <meta name="twitter:description" content="Move school data from Excel and registers to an ERP: what to migrate or archive, cleaning rules, opening fee balances, a trial import and a cut-over plan.">
+
+    <link rel="icon" type="image/png" href="../../assets/images/latest/transparent-logo.png">
+    <link rel="stylesheet" href="../../assets/css/styles-v2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<style>
+        :root {
+            --primary-color: var(--primary-blue);
+            --secondary-color: var(--accent-teal);
+            --accent-color: var(--accent-purple);
+            --text-primary: var(--slate-900);
+            --text-secondary: var(--slate-600);
+            --background-light: var(--slate-50);
+            --border-radius: var(--radius-md);
+            --transition: var(--transition-smooth);
+        }
+        .privacy-hero {
+            background: linear-gradient(135deg, var(--slate-900) 0%, var(--dark-navy) 100%);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid var(--navy-card-border);
+        }
+        .privacy-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.8;
+        }
+        .privacy-hero .container { position: relative; z-index: 2; }
+        .privacy-hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 1.25rem;
+            font-weight: 800;
+            color: var(--pure-white);
+            letter-spacing: -1px;
+            line-height: 1.15;
+        }
+        .privacy-hero p {
+            font-size: 1.15rem;
+            margin-bottom: 1.75rem;
+            opacity: 0.85;
+            max-width: 720px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .privacy-content { padding: 5rem 0; background: var(--background-light); }
+        .privacy-container { max-width: 840px; margin: 0 auto; padding: 0 24px; }
+        .privacy-section {
+            background: var(--pure-white);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--slate-100);
+            transition: var(--transition);
+        }
+        .privacy-section:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(46, 91, 255, 0.1);
+        }
+        .privacy-section h2 {
+            color: var(--slate-900);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            letter-spacing: -0.5px;
+        }
+        .privacy-section h2 i { color: var(--primary-color); }
+        .privacy-section h3 {
+            color: var(--slate-800);
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin: 1.75rem 0 0.75rem;
+        }
+        .privacy-section p {
+            color: var(--slate-600);
+            line-height: 1.75;
+            margin-bottom: 1.25rem;
+        }
+        .privacy-section ul, .privacy-section ol {
+            color: var(--slate-600);
+            line-height: 1.75;
+            margin-bottom: 1.25rem;
+            padding-left: 20px;
+        }
+        .privacy-section li { margin-bottom: 8px; }
+
+        .screen-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 0.5rem 0 1.5rem;
+        }
+        .screen-card {
+            margin: 0;
+            background: #f4f7fb;
+            border: 1px solid var(--slate-100);
+            border-radius: 16px;
+            padding: 16px 12px 14px;
+            text-align: center;
+        }
+        .screen-card img {
+            width: min(220px, 70%);
+            height: auto;
+            border-radius: 22px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+        }
+        .screen-card figcaption {
+            margin-top: 12px;
+            font-size: 0.92rem;
+            line-height: 1.45;
+            color: var(--slate-700);
+        }
+        @media (max-width: 640px) {
+            .screen-grid { grid-template-columns: 1fr; }
+            .screen-card img { width: min(240px, 78%); }
+        }
+
+        .breadcrumb {
+            background: var(--pure-white);
+            padding: 16px 0;
+            border-bottom: 1px solid var(--slate-100);
+            margin-top: 92px;
+        }
+        .breadcrumb-nav {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--slate-400);
+            font-size: 0.9rem;
+            font-weight: 500;
+            flex-wrap: wrap;
+        }
+        .breadcrumb-nav a { color: var(--primary-color); transition: var(--transition); }
+        .breadcrumb-nav a:hover { color: var(--primary-blue-hover); }
+        .back-to-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 28px;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            margin: 40px 0;
+            box-shadow: 0 4px 15px -3px rgba(46, 91, 255, 0.3);
+        }
+        .back-to-home:hover {
+            transform: translateY(-2px);
+            background-color: var(--primary-blue-hover);
+            box-shadow: 0 8px 25px -3px rgba(46, 91, 255, 0.4);
+        }
+        .ai-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+        .ai-table th, .ai-table td { border: 1px solid #f1f5f9; padding: 12px 14px; text-align: left; vertical-align: top; color: #475569; }
+        .ai-table th { background: #f8fafc; color: #0f172a; }
+        .ai-cta { text-align: center; }
+        .ai-cta .hero-actions, .privacy-hero .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 1.25rem; }
+        .faq-block { margin-bottom: 1.25rem; }
+        .faq-block h3 { margin-top: 0; font-size: 1.1rem; }
+        .blog-meta { opacity: 0.75; font-size: 0.95rem; margin-bottom: 0 !important; }
+        .blog-card-grid { display: grid; gap: 1.5rem; }
+        .blog-card {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 1.25rem;
+            align-items: stretch;
+            text-decoration: none;
+            color: inherit;
+            background: var(--pure-white);
+            border: 1px solid var(--slate-100);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+        .blog-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: rgba(46, 91, 255, 0.12); }
+        .blog-card img { width: 100%; height: 100%; object-fit: cover; min-height: 160px; }
+        .blog-card-body { padding: 1.25rem 1.25rem 1.25rem 0; }
+        .blog-card-body h2 { font-size: 1.25rem; margin: 0.35rem 0 0.75rem; color: var(--slate-900); letter-spacing: -0.02em; }
+        .blog-card-body p { color: var(--slate-600); margin: 0; line-height: 1.6; }
+        .blog-card-date { font-size: 0.85rem; font-weight: 600; color: var(--primary-color); }
+        @media (max-width: 991px) { .breadcrumb { margin-top: 70px; } }
+        @media (max-width: 768px) {
+            .privacy-hero h1 { font-size: 2.2rem; }
+            .privacy-container { padding: 0 16px; }
+            .privacy-section { padding: 24px; }
+            .blog-card { grid-template-columns: 1fr; }
+            .blog-card-body { padding: 0 1.25rem 1.25rem; }
+        }
+    </style>
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4ycNT2YXzXSWgSSjGspzWW",debug:false});</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "School ERP Data Migration: Moving from Excel and Registers Without Losing a Record or a Rupee", "description": "Move school data from Excel and registers to an ERP: what to migrate or archive, cleaning rules, opening fee balances, a trial import and a cut-over plan.", "datePublished": "2026-12-04", "author": {"@type": "Organization", "name": "ConnectEdu Team", "url": "https://connectedu.in"}, "publisher": {"@type": "Organization", "name": "ConnectEdu", "url": "https://connectedu.in"}, "image": "https://connectedu.in/assets/images/school-erp-data-migration-excel.jpg", "mainEntityOfPage": "https://connectedu.in/blog/school-erp-data-migration-excel/"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I migrate school data from Excel to an ERP?", "acceptedAnswer": {"@type": "Answer", "text": "List every sheet and register, decide what moves and what is archived, clean the data on a copy, set up classes and the fee structure in the ERP, run a trial import on a sample, then import everything on a fixed cut-over date and check counts and fee balances before going live."}}, {"@type": "Question", "name": "Should we import old fee receipts and marks into the new ERP?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not all of them. Most schools bring in current students, parents, staff, the fee structure and each student's opening fee balance, and keep earlier receipts and past marks in a safe archive. Ask your vendor what it can import."}}, {"@type": "Question", "name": "When is the best time to switch school ERP?", "acceptedAnswer": {"@type": "Answer", "text": "At a term or session boundary, away from exam weeks and big fee due dates. For CBSE schools with an April session, deciding in December or January leaves time to clean data and train staff."}}, {"@type": "Question", "name": "How long does school ERP data migration take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends mostly on how clean your data is. Cleaning and checking usually take longer than the import itself. Ask the vendor for its onboarding timeline and plan your cut-over date around your own cleaning work."}}, {"@type": "Question", "name": "How do we check the migrated data is correct?", "acceptedAnswer": {"@type": "Answer", "text": "Compare student counts by class and section, fee totals by class and fee head, and a sample of individual records against the source files. Have admissions, accounts and the office head each sign off their part."}}]}</script>
+</head>
+
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PDDRVMHG"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="header" id="home">
+        <div class="container">
+            <div class="nav-container">
+                <a href="../../index.html#home" class="logo-wrapper">
+                    <img src="../../assets/images/latest/logo-text.png" alt="Connectedu Logo">
+                </a>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="../../index.html#features" class="nav-link">Features</a></li>
+                        <li><a href="../../admin-ai-agent-for-schools.html" class="nav-link">Admin AI Agent <span class="nav-new-badge">NEW</span></a></li>
+                        <li><a href="../../index.html#solutions" class="nav-link">Solutions</a></li>
+                        <li><a href="../../index.html#pricing" class="nav-link">Pricing</a></li>
+                        <li><a href="../../index.html#about" class="nav-link">About</a></li>
+                        <li><a href="../../video-tutorials/" class="nav-link">Resources</a></li>
+                        <li><a href="/blog/" class="nav-link active">Blog</a></li>
+                        <li class="nav-actions-mobile">
+                            <a href="https://schools.connectedu.in/site/login" class="btn btn-secondary">Login</a>
+                            <a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <a href="https://schools.connectedu.in/site/login" class="login-link">Login</a>
+                    <a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="../../index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="/blog/">Blog</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>School ERP Data Migration</span>
+            </nav>
+        </div>
+    </section>
+
+    <section class="privacy-hero">
+        <div class="container">
+            <h1>School ERP Data Migration: Moving from Excel and Registers Without Losing a Record or a Rupee</h1>
+            <p class="blog-meta">4 Dec 2026 · Choosing an ERP · ConnectEdu Team</p>
+            <div class="hero-actions">
+                <a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+                <a href="https://schools.connectedu.in/site/login" class="btn btn-secondary">School Login</a>
+            </div>
+        </div>
+    </section>
+<section class="privacy-content">
+<div class="privacy-container">
+
+<div class="privacy-section">
+
+<img src="../../assets/images/school-erp-data-migration-excel.jpg" alt="Flat illustration of a spreadsheet with flagged rows and paper registers moving along an arrow into a laptop dashboard of student cards with green ticks, with a school office administrator in front" style="width:100%;height:auto;border-radius:12px;margin-bottom:1.5rem;">
+
+<p>Most schools that buy a school ERP don't struggle with the software. They struggle with the move. The admission register is in one Excel file, the fee dues in the accountant's own workbook, parent phone numbers in a class teacher's sheet and last year's receipts in a cupboard. If those go into the new system as they are, the ERP shows the same mistakes as the spreadsheets, only now everyone trusts them.</p>
+<p>A good school ERP data migration is mostly office work, not IT work. You decide what moves and what stays archived, clean it, bring in opening fee balances rather than years of history, test with a trial import, and pick one cut-over date after which the old files are read-only.</p>
+<p>This guide is for principals, administrators and accounts heads moving from Excel and paper registers (or an old system) to a cloud school ERP. It covers what to migrate, how to clean it, how to handle fees, how to check the import, a cut-over week plan, bringing parents and staff on board, data protection during the move, and the questions to ask your vendor.</p>
+
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-folder-open"></i> Decide what moves and what gets archived</h2>
+<p>Start by walking through the office and listing every register, sheet and receipt book, who keeps it and what it feeds. Ask for the private copies too: the accountant's workbook, the clerk's phone list, a class teacher's sheet. Where two files disagree, decide which one is correct now, before the import.</p>
+<p>Not everything needs to move. Current records move; history is usually archived where you can still find it.</p>
+<table class="ai-table">
+<thead>
+<tr>
+<th>Record</th>
+<th>Move into the ERP?</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Admission register / student master</td>
+<td>Yes, current students</td>
+<td>Students who have left stay in the archive unless you need them for certificates</td>
+</tr>
+<tr>
+<td>Parent and guardian contacts</td>
+<td>Yes</td>
+<td>Clean phone numbers first; parent app access depends on them</td>
+</tr>
+<tr>
+<td>Staff list</td>
+<td>Yes, current staff</td>
+<td>Roles decide what each person can see later</td>
+</tr>
+<tr>
+<td>Classes, sections and subjects</td>
+<td>Yes</td>
+<td>Agree one naming style before anything else</td>
+</tr>
+<tr>
+<td>Fee structure (heads, instalments, concessions)</td>
+<td>Yes</td>
+<td>Rewrite it as one clear table first</td>
+</tr>
+<tr>
+<td>Pending dues per student</td>
+<td>Yes, as opening balances</td>
+<td>See the fees section below</td>
+</tr>
+<tr>
+<td>This year's receipts</td>
+<td>Ask your vendor</td>
+<td>At least keep the last receipt number so numbering continues</td>
+</tr>
+<tr>
+<td>Earlier years' receipts</td>
+<td>Usually archive</td>
+<td>Keep the files and books safe and findable</td>
+</tr>
+<tr>
+<td>Attendance registers</td>
+<td>Start fresh from the cut-over date</td>
+<td>Keep old registers for inspection and the 75% attendance check</td>
+</tr>
+<tr>
+<td>Past marks and report cards</td>
+<td>Usually archive</td>
+<td>Keep the running exam's sheet until its results are out</td>
+</tr>
+<tr>
+<td>Certificate registers (TC, bonafide)</td>
+<td>Archive</td>
+<td>Note the last serial number issued</td>
+</tr>
+<tr>
+<td>Bus routes and stops</td>
+<td>Yes</td>
+<td>Route, stop and which student uses which</td>
+</tr>
+</tbody>
+</table>
+<p>A useful rule: <strong>migrate what the office uses every week; archive what it only looks up</strong>.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-calendar-check"></i> Pick the cut-over date</h2>
+<p>The cut-over date is the day the ERP becomes the record and the spreadsheets stop changing. Pick it before you start cleaning, because everything works back from it.</p>
+<ul>
+<li><strong>A term or session boundary is easiest.</strong> For CBSE schools the session starts in April, so a decision in December or January leaves time to clean data, train staff and go live before admissions and the first fee instalment. Mid-year moves work too, but take more reconciliation.</li>
+<li><strong>Avoid exam weeks and fee due dates.</strong> Don't go live in the week results are prepared or the week the biggest instalment falls due.</li>
+<li><strong>Freeze the source.</strong> From a fixed time on the cut-over day, the old files are read-only. Anything that has to change after that is written in a short change log and entered in the ERP.</li>
+<li><strong>Name one owner.</strong> One person (often the administrator or office manager) decides when data is ready, with the accounts head signing off on fees.</li>
+</ul>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-broom"></i> Clean the data before you import it</h2>
+<p>Work on a copy of each file. Whatever is wrong in the sheet will be wrong in the ERP, only harder to see.</p>
+<table class="ai-table">
+<thead>
+<tr>
+<th>Fix</th>
+<th>The rule</th>
+<th>Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One row per student</td>
+<td>Every child appears once, matched on admission number, not on name</td>
+<td>Two children can share a name; don't delete "duplicates" by name</td>
+</tr>
+<tr>
+<td>Admission numbers</td>
+<td>One per child, never reused, kept as text</td>
+<td>Clashes after a register was restarted or two branches merged</td>
+</tr>
+<tr>
+<td>Class and section names</td>
+<td>One spelling everywhere: "Class 6", not "VI", "6th" and "six"</td>
+<td>Section letters typed in different cases or with spaces</td>
+</tr>
+<tr>
+<td>Names</td>
+<td>Spelt as in the birth certificate or Aadhaar</td>
+<td>Mismatches cause trouble later on APAAR and board registrations</td>
+</tr>
+<tr>
+<td>Dates of birth and admission</td>
+<td>Real dates in one format</td>
+<td>Dates stored as text such as "5.3.12"; birth years that don't fit the class</td>
+</tr>
+<tr>
+<td>Mobile numbers</td>
+<td>One 10-digit number per cell, a separate column for an alternate number</td>
+<td>Spaces, "+91", two numbers in one cell, landlines</td>
+</tr>
+<tr>
+<td>Long ID numbers (APAAR, Aadhaar)</td>
+<td>Format the column as Text before you paste</td>
+<td>Excel turns long numbers into scientific notation and rounds anything past 15 digits to zero</td>
+</tr>
+<tr>
+<td>Siblings</td>
+<td>Linked to the same parent record</td>
+<td>Different phone numbers on each sibling's row</td>
+</tr>
+</tbody>
+</table>
+<p>Excel's own documentation explains the ID problem: it removes leading zeros and converts large numbers to scientific notation, and it keeps only 15 significant digits. Formatting the column as Text (or importing it as Text) keeps the number as typed. Check a sample of 12-digit APAAR numbers after every copy and paste.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-indian-rupee-sign"></i> Fees: bring balances, not the whole history</h2>
+<p>Fees are where migrations go wrong, because rows import easily and rupees don't.</p>
+<ol>
+<li><strong>Close the old books on the cut-over date.</strong> Everything paid up to that day is recorded in the old system or receipt books.</li>
+<li><strong>Work out each student's opening balance.</strong> For every child, list the amount still pending by fee head and instalment as on the cut-over date. Agree it with the accounts head.</li>
+<li><strong>Set up the fee structure in the ERP</strong> with the same heads, instalments and concessions, so new bills match what parents expect.</li>
+<li><strong>Load the opening balances</strong>, then compare totals by class and by fee head with the old dues list, to the rupee.</li>
+<li><strong>Spot-check families you know</strong>: a sibling pair with a concession, a child who paid part of an instalment, a child who joined mid-year, an RTE student.</li>
+<li><strong>Continue receipt numbering</strong> from the last number issued, or start a new clearly marked series from the cut-over date, as your auditor prefers.</li>
+</ol>
+<p>Illustrative example: if the old dues list says Class 7 owes ₹3,40,000 across 62 students and the ERP shows ₹3,38,500, don't go live until you have found the ₹1,500. It is usually one student, one concession or one part payment.</p>
+<p>Keep earlier years' receipts in the archive. If a parent questions an old payment, the office looks it up there.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-scale-balanced"></i> Run a trial import and check it properly</h2>
+<p>Before the full import, load a test set and check it with the people who know the records.</p>
+<ul>
+<li><strong>Pick a representative sample.</strong> At least one section from each level, plus the awkward cases: siblings, a transfer-in, a concession, a part payment, a student with two guardians, a student on the bus.</li>
+<li><strong>Check counts by class and section</strong>, not just a grand total. The same total can hide one missing child and one duplicate.</li>
+<li><strong>Open individual records.</strong> Compare a few children's names, dates of birth, parents' numbers and fee balances against the register.</li>
+<li><strong>Check relationships.</strong> Is each sibling linked to the right parent? Is each bus student on the right route and stop?</li>
+<li><strong>Fix the source, then re-import.</strong> Correct mistakes in the cleaned file, not just in the ERP, so the full import doesn't repeat them.</li>
+<li><strong>Get sign-off.</strong> The admissions in-charge signs off students and parents, accounts signs off fees, and the HR or office head signs off staff.</li>
+</ul>
+<p>A message saying "import successful" only proves the file was accepted. It doesn't prove the data is right.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-list-check"></i> The cut-over week</h2>
+<p>A simple plan for the week the ERP becomes the record:</p>
+<table class="ai-table">
+<thead>
+<tr>
+<th>Day</th>
+<th>What happens</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Before the week</td>
+<td>Final cleaned files ready; fee structure and classes set up; staff trained</td>
+<td>Administrator, accounts, vendor</td>
+</tr>
+<tr>
+<td>Day 1</td>
+<td>Freeze the old files; full import of students, parents, staff</td>
+<td>Administrator, vendor</td>
+</tr>
+<tr>
+<td>Day 2</td>
+<td>Load opening fee balances; reconcile totals by class and fee head</td>
+<td>Accounts head</td>
+</tr>
+<tr>
+<td>Day 3</td>
+<td>Spot-check records; fix and re-import exceptions</td>
+<td>Admissions, class teachers</td>
+</tr>
+<tr>
+<td>Day 4</td>
+<td>Start attendance in the ERP; send parent app invitations</td>
+<td>Class teachers, office</td>
+</tr>
+<tr>
+<td>Day 5</td>
+<td>First fee bills or reminders from the ERP; check the first receipts</td>
+<td>Accounts</td>
+</tr>
+<tr>
+<td>Weeks 2–4</td>
+<td>Keep the change log; review questions from staff and parents weekly</td>
+<td>Administrator</td>
+</tr>
+</tbody>
+</table>
+<p>For the first fee cycle, some schools also keep a parallel check: the accountant compares the ERP's dues and receipts against a simple sheet until both agree. Stop the parallel sheet once one cycle reconciles, or staff will keep updating two places.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-users"></i> Bringing parents and staff onto the new system</h2>
+<p>The migration isn't finished when the data is in. It's finished when people use it.</p>
+<ul>
+<li><strong>Staff first.</strong> Train the fee counter, class teachers and office on the tasks they do daily: marking attendance, taking a payment, finding a student. Give each person only the access their job needs.</li>
+<li><strong>Parents next.</strong> Send the parent app invitation after phone numbers are clean and fee balances are correct, so the first thing a parent sees is right.</li>
+<li><strong>Tell parents what changed.</strong> A short note: which app to install, which number it uses, where they will now see fees, attendance and notices, and who to call if something looks wrong.</li>
+<li><strong>Expect corrections.</strong> Parents will spot wrong spellings and old phone numbers. Log each correction so you can see who changed what.</li>
+<li><strong>Set a date to retire the old files.</strong> After that date the spreadsheets are archive only.</li>
+</ul>
+<p>Our guide to <a href="https://connectedu.in/blog/school-parent-communication-india/">school–parent communication</a> covers what parents actually open.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-shield-halved"></i> Keep student data safe during the move</h2>
+<p>A migration means student and parent data is copied, emailed, uploaded and stored in more places than usual. Treat it carefully.</p>
+<ul>
+<li><strong>Share files through a secure channel</strong>, not personal WhatsApp or personal email. Limit who has the full files.</li>
+<li><strong>Send only what is needed.</strong> If the ERP doesn't need a field, don't include it.</li>
+<li><strong>Delete working copies</strong> on laptops and pen drives once the import is signed off; keep one archive copy in a controlled location.</li>
+<li><strong>Get it in writing.</strong> Ask the vendor for its data processing terms before you send real data.</li>
+</ul>
+<p>India's Digital Personal Data Protection Rules, 2025 set the standard. Rule 6 asks organisations that decide how personal data is used (a school, for student and parent data) to protect it, including when a vendor processes it on their behalf, with measures such as encryption, access control, logs, backups and contract terms with the vendor. These duties apply from 13 May 2027, but they are a sensible checklist for a migration today. See our <a href="https://connectedu.in/blog/dpdp-act-for-schools/">DPDP Act guide for schools</a>.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-clipboard-question"></i> Questions to ask your ERP vendor about migration</h2>
+<p>Ask these before you sign, and get the answers in writing:</p>
+<ol>
+<li>Which records do you import: students, parents, staff, fee structures, opening balances, receipts, marks, attendance?</li>
+<li>In what format (CSV or Excel template), and who prepares it: you or us?</li>
+<li>Will you run a trial import on a sample before the full one?</li>
+<li>How will we reconcile fee balances after the import, and who signs off?</li>
+<li>What happens to records that fail to import? Do we get an exceptions list?</li>
+<li>How are siblings and two-guardian families handled?</li>
+<li>How long does onboarding take, and is training included for office, accounts and teachers?</li>
+<li>How are parents invited to the app?</li>
+<li>Where is our data hosted, how often is it backed up, and can we export it if we leave?</li>
+<li>Is there an edit history (audit log) once we're live, so we can see who changed a record?</li>
+</ol>
+<p>For the wider buying checklist, see our <a href="https://connectedu.in/blog/school-erp-checklist-cbse-icse/">school ERP checklist for CBSE and ICSE schools</a>.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-puzzle-piece"></i> Where ConnectEdu fits</h2>
+<p>ConnectEdu is a cloud school management system with attendance, fees, exams and report cards, bus tracking and a parent app working from <a href="https://connectedu.in/blog/what-is-a-single-student-record/">one record per child</a>.</p>
+<p>For the move itself, the office can admit students one by one or import them in bulk from a CSV file; there is a <a href="https://connectedu.in/video-tutorials/">video tutorial</a> for both. Our <a href="https://connectedu.in/delivery-policy.html">delivery policy</a> sets out onboarding: a session with our customer success team to help with bulk student and teacher CSV upload, timetable setup, fee structure configuration and parent app invitations, within 1 to 3 business days. Our rollout includes support for migration, configuration and team training.</p>
+<p>Once you're live:</p>
+<ul>
+<li><strong>Fees</strong>: fee structures and instalments, online payment by UPI, cards and net banking, scheduled reminders, automatic receipts, and payment history in the parent app. See <a href="https://connectedu.in/blog/school-fee-management-software-india/">school fee management software</a>.</li>
+<li><strong>Edit history</strong>: the audit log records edits to marks, fees, attendance and student details, so corrections after go-live are traceable. See <a href="https://connectedu.in/blog/school-erp-audit-log-marks-fees-attendance/">who changed this mark?</a></li>
+<li><strong>Access and backups</strong>: staff access can be limited by role, and backups are taken every day. More in <a href="https://connectedu.in/blog/cloud-vs-on-premise-school-erp/">cloud or on-premise school ERP</a>.</li>
+<li><strong>Admin AI Agent</strong>: principals can check the imported data by asking questions such as "How many Class 9 students were absent more than five days this term?" or "How much fee is pending for Class 8?" in any language, with answers in English. Answers come from live school data via secure database queries. Today the agent searches and answers; it does not send reminders or take actions.</li>
+</ul>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-circle-question"></i> Frequently asked questions</h2>
+<div class="faq-block">
+<h3>How do I migrate school data from Excel to an ERP?</h3>
+<p>List every sheet and register, decide what moves and what is archived, clean the data on a copy, set up classes and the fee structure in the ERP, run a trial import on a sample, then import everything on a fixed cut-over date and check counts and fee balances before going live.</p>
+</div>
+<div class="faq-block">
+<h3>Should we import old fee receipts and marks into the new ERP?</h3>
+<p>Usually not all of them. Most schools bring in current students, parents, staff, the fee structure and each student's opening fee balance, and keep earlier receipts and past marks in a safe archive. Ask your vendor what it can import.</p>
+</div>
+<div class="faq-block">
+<h3>When is the best time to switch school ERP?</h3>
+<p>At a term or session boundary, away from exam weeks and big fee due dates. For CBSE schools with an April session, deciding in December or January leaves time to clean data and train staff.</p>
+</div>
+<div class="faq-block">
+<h3>How long does school ERP data migration take?</h3>
+<p>It depends mostly on how clean your data is. Cleaning and checking usually take longer than the import itself. Ask the vendor for its onboarding timeline and plan your cut-over date around your own cleaning work.</p>
+</div>
+<div class="faq-block">
+<h3>How do we check the migrated data is correct?</h3>
+<p>Compare student counts by class and section, fee totals by class and fee head, and a sample of individual records against the source files. Have admissions, accounts and the office head each sign off their part.</p>
+</div>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-book"></i> Sources</h2>
+<ul>
+<li>Microsoft Support, "Keeping leading zeros and large numbers" (Excel), accessed 4 December 2026: <a href="https://support.microsoft.com/en-us/office/keeping-leading-zeros-and-large-numbers-1bf7b935-36e1-4985-842f-5dfa51f85fe7">support.microsoft.com</a></li>
+<li>Ministry of Electronics and Information Technology, Digital Personal Data Protection Rules, 2025, notified 13 November 2025, Rule 6 (reasonable security safeguards): <a href="https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa?pageTitle=Digital-Personal-Data-Protection-Rules-2025.pdf">meity.gov.in</a></li>
+<li>ConnectEdu delivery policy (onboarding, data import and mobile app access), accessed 4 December 2026: <a href="https://connectedu.in/delivery-policy.html">connectedu.in/delivery-policy.html</a></li>
+<li>ConnectEdu video tutorials, "Manual Student Admission and Bulk CSV Import": <a href="https://connectedu.in/video-tutorials/">connectedu.in/video-tutorials/</a></li>
+</ul>
+</div>
+
+<div class="privacy-section ai-cta">
+<h2><i class="fas fa-handshake"></i> Talk to ConnectEdu</h2>
+<p>Bring a copy of your student list and fee structure, and we will walk you through how they would come into ConnectEdu and what your office would check before going live. Book a 30-minute ConnectEdu demo, or log in if your school already uses ConnectEdu.</p>
+<p><em>By ConnectEdu Team</em></p>
+<div class="hero-actions">
+<a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+<a href="https://schools.connectedu.in/site/login" class="btn btn-secondary">School Login</a>
+</div>
+</div>
+
+            <a href="/blog/" class="back-to-home"><i class="fas fa-arrow-left"></i> Back to Blog</a>
+
+        
+
+        </div>
+    </section>
+
+
+<footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h4>Connectedu</h4>
+                    <p>Revolutionizing school management and bridging parent-classroom connections through advanced real-time SaaS technology.</p>
+                    <div class="footer-app-badges">
+                        <a href="https://play.google.com/store/apps/details?id=com.mslabba.connecteduapp" target="_blank" rel="noopener" class="footer-app-btn" title="Download on Google Play">
+                            <i class="fa-brands fa-google-play"></i>
+                            <span>Google Play</span>
+                        </a>
+                        <a href="https://apps.apple.com/us/app/connectedu-inray/id6800581730" target="_blank" rel="noopener" class="footer-app-btn" title="Download on App Store">
+                            <i class="fa-brands fa-apple"></i>
+                            <span>App Store</span>
+                        </a>
+                    </div>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Features</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../index.html#features">Smart Attendance</a></li>
+                        <li class="footer-link"><a href="../../index.html#features">Bus Tracking</a></li>
+                        <li class="footer-link"><a href="../../index.html#features">Digital Ledger Fees</a></li>
+                        <li class="footer-link"><a href="../../index.html#features">AI Automation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Solutions</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../index.html#solutions">For Principals</a></li>
+                        <li class="footer-link"><a href="../../index.html#solutions">For Administrators</a></li>
+                        <li class="footer-link"><a href="../../index.html#solutions">For Teachers</a></li>
+                        <li class="footer-link"><a href="../../index.html#solutions">For Parents</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Pricing</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../index.html#pricing">Annual Plans</a></li>
+                        <li class="footer-link"><a href="../../index.html#pricing">Onboarding Support</a></li>
+                        <li class="footer-link"><a href="../../index.html#pricing">Custom Setup</a></li>
+                        <li class="footer-link"><a href="../../index.html#pricing">Addons</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Resources</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../admin-ai-agent-for-schools.html">Admin AI Agent</a></li>
+                        <li class="footer-link"><a href="/blog/">Blog</a></li>
+                        <li class="footer-link"><a href="../../index.html#resources">Knowledge Base</a></li>
+                        <li class="footer-link"><a href="../../index.html#resources">Video Walkthroughs</a></li>
+                        <li class="footer-link"><a href="../../index.html#resources">Platform Status</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Connectedu. A product of <a href="https://inraylabs.com" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">INRAY LABS PRIVATE LIMITED</a> (CIN: U62099KL2026PTC104994). All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="../../privacy-policy.html">Privacy Policy</a>
+                    <a href="../../terms-conditions.html">Terms & Conditions</a>
+                    <a href="../../refund-policy.html">Cancellation & Refund Policy</a>
+                    <a href="../../delivery-policy.html">Shipping & Delivery Policy</a>
+                    <a href="../../contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="contact-modal" id="contactSalesModal">
+        <div class="contact-modal-content glass-card">
+            <button class="contact-modal-close" aria-label="Close contact modal">&times;</button>
+            <div class="contact-modal-header">
+                <h3>Talk to our Sales Team</h3>
+                <p>Learn how Connectedu can transform parent communication and school administration.</p>
+            </div>
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-sales-form">
+                <input type="hidden" name="access_key" value="e6c00b1f-b590-4d88-9fe9-2616c56c2914">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                <div class="form-grid">
+                    <div class="form-group-v2">
+                        <label for="salesName">Contact Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="salesName" name="name" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+                    <div class="form-group-v2">
+                        <label for="salesEmail">Work Email</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="salesEmail" name="email" placeholder="principal@yourschool.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group-v2">
+                        <label for="salesPhone">Phone Number</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="salesPhone" name="phone" placeholder="e.g. +91 98765 43210" required>
+                        </div>
+                    </div>
+                    <div class="form-group-v2">
+                        <label for="salesSchool">School Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-school"></i>
+                            <input type="text" id="salesSchool" name="school_name" placeholder="e.g. Greenfield Public School" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group-v2 full-width">
+                    <label for="salesMessage">Tell us about your school</label>
+                    <div class="input-wrapper textarea-wrapper">
+                        <i class="fa-solid fa-comment-dots"></i>
+                        <textarea id="salesMessage" name="message" rows="4" placeholder="How many students do you manage? What specific features (fees, attendance, bus tracking) are you looking to optimize?" required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary submit-sales-btn">
+                    <span>Send Inquiry</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <script src="../../assets/js/app-v2.js"></script>
+    <script>
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('.privacy-section').forEach((section, index) => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            section.style.transitionDelay = `${index * 0.08}s`;
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>

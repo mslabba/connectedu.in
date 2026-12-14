@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PDDRVMHG');</script>
+    <!-- End Google Tag Manager -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17526502385"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'AW-17526502385');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPI AutoPay for School Fees: Rules and Rollout | ConnectEdu</title>
+    <meta name="title" content="UPI AutoPay for School Fees: Rules and Rollout | ConnectEdu">
+    <meta name="description" content="How UPI AutoPay works for school fees: RBI and NPCI mandate rules, the ₹15,000 limit, fixed vs variable mandates, failed debits and a rollout plan.">
+    <meta name="keywords" content="UPI AutoPay for school fees, school fee e-mandate India, recurring school fee collection, UPI AutoPay limit, e-NACH school fees, online school fee payment India, ConnectEdu">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://connectedu.in/blog/upi-autopay-school-fees/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://connectedu.in/blog/upi-autopay-school-fees/">
+    <meta property="og:title" content="UPI AutoPay for School Fees: Rules and Rollout | ConnectEdu">
+    <meta property="og:description" content="How UPI AutoPay works for school fees: RBI and NPCI mandate rules, the ₹15,000 limit, fixed vs variable mandates, failed debits and a rollout plan.">
+    <meta property="og:image" content="https://connectedu.in/assets/images/upi-autopay-school-fees.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPI AutoPay for School Fees: Rules and Rollout | ConnectEdu">
+    <meta name="twitter:description" content="How UPI AutoPay works for school fees: RBI and NPCI mandate rules, the ₹15,000 limit, fixed vs variable mandates, failed debits and a rollout plan.">
+
+    <link rel="icon" type="image/png" href="../../assets/images/latest/transparent-logo.png">
+    <link rel="stylesheet" href="../../assets/css/styles-v2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<style>
+        :root {
+            --primary-color: var(--primary-blue);
+            --secondary-color: var(--accent-teal);
+            --accent-color: var(--accent-purple);
+            --text-primary: var(--slate-900);
+            --text-secondary: var(--slate-600);
+            --background-light: var(--slate-50);
+            --border-radius: var(--radius-md);
+            --transition: var(--transition-smooth);
+        }
+        .privacy-hero {
+            background: linear-gradient(135deg, var(--slate-900) 0%, var(--dark-navy) 100%);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid var(--navy-card-border);
+        }
+        .privacy-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.8;
+        }
+        .privacy-hero .container { position: relative; z-index: 2; }
+        .privacy-hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 1.25rem;
+            font-weight: 800;
+            color: var(--pure-white);
+            letter-spacing: -1px;
+            line-height: 1.15;
+        }
+        .privacy-hero p {
+            font-size: 1.15rem;
+            margin-bottom: 1.75rem;
+            opacity: 0.85;
+            max-width: 720px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .privacy-content { padding: 5rem 0; background: var(--background-light); }
+        .privacy-container { max-width: 840px; margin: 0 auto; padding: 0 24px; }
+        .privacy-section {
+            background: var(--pure-white);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--slate-100);
+            transition: var(--transition);
+        }
+        .privacy-section:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(46, 91, 255, 0.1);
+        }
+        .privacy-section h2 {
+            color: var(--slate-900);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            letter-spacing: -0.5px;
+        }
+        .privacy-section h2 i { color: var(--primary-color); }
+        .privacy-section h3 {
+            color: var(--slate-800);
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin: 1.75rem 0 0.75rem;
+        }
+        .privacy-section p {
+            color: var(--slate-600);
+            line-height: 1.75;
+            margin-bottom: 1.25rem;
+        }
+        .privacy-section ul, .privacy-section ol {
+            color: var(--slate-600);
+            line-height: 1.75;
+            margin-bottom: 1.25rem;
+            padding-left: 20px;
+        }
+        .privacy-section li { margin-bottom: 8px; }
+
+        .screen-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 0.5rem 0 1.5rem;
+        }
+        .screen-card {
+            margin: 0;
+            background: #f4f7fb;
+            border: 1px solid var(--slate-100);
+            border-radius: 16px;
+            padding: 16px 12px 14px;
+            text-align: center;
+        }
+        .screen-card img {
+            width: min(220px, 70%);
+            height: auto;
+            border-radius: 22px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+        }
+        .screen-card figcaption {
+            margin-top: 12px;
+            font-size: 0.92rem;
+            line-height: 1.45;
+            color: var(--slate-700);
+        }
+        @media (max-width: 640px) {
+            .screen-grid { grid-template-columns: 1fr; }
+            .screen-card img { width: min(240px, 78%); }
+        }
+
+        .breadcrumb {
+            background: var(--pure-white);
+            padding: 16px 0;
+            border-bottom: 1px solid var(--slate-100);
+            margin-top: 92px;
+        }
+        .breadcrumb-nav {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--slate-400);
+            font-size: 0.9rem;
+            font-weight: 500;
+            flex-wrap: wrap;
+        }
+        .breadcrumb-nav a { color: var(--primary-color); transition: var(--transition); }
+        .breadcrumb-nav a:hover { color: var(--primary-blue-hover); }
+        .back-to-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 28px;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            margin: 40px 0;
+            box-shadow: 0 4px 15px -3px rgba(46, 91, 255, 0.3);
+        }
+        .back-to-home:hover {
+            transform: translateY(-2px);
+            background-color: var(--primary-blue-hover);
+            box-shadow: 0 8px 25px -3px rgba(46, 91, 255, 0.4);
+        }
+        .ai-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+        .ai-table th, .ai-table td { border: 1px solid #f1f5f9; padding: 12px 14px; text-align: left; vertical-align: top; color: #475569; }
+        .ai-table th { background: #f8fafc; color: #0f172a; }
+        .ai-cta { text-align: center; }
+        .ai-cta .hero-actions, .privacy-hero .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 1.25rem; }
+        .faq-block { margin-bottom: 1.25rem; }
+        .faq-block h3 { margin-top: 0; font-size: 1.1rem; }
+        .blog-meta { opacity: 0.75; font-size: 0.95rem; margin-bottom: 0 !important; }
+        .blog-card-grid { display: grid; gap: 1.5rem; }
+        .blog-card {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 1.25rem;
+            align-items: stretch;
+            text-decoration: none;
+            color: inherit;
+            background: var(--pure-white);
+            border: 1px solid var(--slate-100);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+        .blog-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: rgba(46, 91, 255, 0.12); }
+        .blog-card img { width: 100%; height: 100%; object-fit: cover; min-height: 160px; }
+        .blog-card-body { padding: 1.25rem 1.25rem 1.25rem 0; }
+        .blog-card-body h2 { font-size: 1.25rem; margin: 0.35rem 0 0.75rem; color: var(--slate-900); letter-spacing: -0.02em; }
+        .blog-card-body p { color: var(--slate-600); margin: 0; line-height: 1.6; }
+        .blog-card-date { font-size: 0.85rem; font-weight: 600; color: var(--primary-color); }
+        @media (max-width: 991px) { .breadcrumb { margin-top: 70px; } }
+        @media (max-width: 768px) {
+            .privacy-hero h1 { font-size: 2.2rem; }
+            .privacy-container { padding: 0 16px; }
+            .privacy-section { padding: 24px; }
+            .blog-card { grid-template-columns: 1fr; }
+            .blog-card-body { padding: 0 1.25rem 1.25rem; }
+        }
+    </style>
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4ycNT2YXzXSWgSSjGspzWW",debug:false});</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "UPI AutoPay for School Fees: How Mandates Work, the ₹15,000 Limit and a Rollout Plan for Schools", "description": "How UPI AutoPay works for school fees: RBI and NPCI mandate rules, the ₹15,000 limit, fixed vs variable mandates, failed debits and a rollout plan.", "datePublished": "2026-12-03", "author": {"@type": "Organization", "name": "ConnectEdu Team", "url": "https://connectedu.in"}, "publisher": {"@type": "Organization", "name": "ConnectEdu", "url": "https://connectedu.in"}, "image": "https://connectedu.in/assets/images/upi-autopay-school-fees.jpg", "mainEntityOfPage": "https://connectedu.in/blog/upi-autopay-school-fees/"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can schools use UPI AutoPay for fees?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. UPI AutoPay works for recurring payments to any merchant whose payment provider supports it. The school (through its payment gateway or bank) sends a mandate request, the parent approves it once with their UPI PIN, and the fee is debited on each due date."}}, {"@type": "Question", "name": "What is the UPI AutoPay limit for school fees?", "acceptedAnswer": {"@type": "Answer", "text": "Recurring debits up to ₹15,000 go through without the parent entering their UPI PIN again. Above ₹15,000, the parent must authenticate each debit. The higher ₹1,00,000 limit applies only to insurance premiums, mutual funds and credit card bills, not school fees."}}, {"@type": "Question", "name": "Can parents cancel a school fee AutoPay mandate?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Parents can pause, skip a single debit or revoke the mandate at any time in their UPI app. The school should keep the reminder and payment link route open for anyone who does."}}, {"@type": "Question", "name": "Do parents get notified before the fee is debited?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Under the RBI e-mandate framework, the bank or UPI app must send a pre-debit notification at least 24 hours before each debit, with the merchant name, amount, date and mandate reference, and a confirmation after the debit."}}, {"@type": "Question", "name": "Is UPI AutoPay mandatory for schools?", "acceptedAnswer": {"@type": "Answer", "text": "No. Neither the RBI nor CBSE requires schools to offer AutoPay. CBSE's Circular 12/2026 encourages digital and ERP-linked recurring payments in advisory terms. Offer AutoPay as an option alongside UPI, card and net banking payments."}}]}</script>
+</head>
+
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PDDRVMHG"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="header" id="home">
+        <div class="container">
+            <div class="nav-container">
+                <a href="../../index.html#home" class="logo-wrapper">
+                    <img src="../../assets/images/latest/logo-text.png" alt="Connectedu Logo">
+                </a>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="../../index.html#features" class="nav-link">Features</a></li>
+                        <li><a href="../../admin-ai-agent-for-schools.html" class="nav-link">Admin AI Agent <span class="nav-new-badge">NEW</span></a></li>
+                        <li><a href="../../index.html#solutions" class="nav-link">Solutions</a></li>
+                        <li><a href="../../index.html#pricing" class="nav-link">Pricing</a></li>
+                        <li><a href="../../index.html#about" class="nav-link">About</a></li>
+                        <li><a href="../../video-tutorials/" class="nav-link">Resources</a></li>
+                        <li><a href="/blog/" class="nav-link active">Blog</a></li>
+                        <li class="nav-actions-mobile">
+                            <a href="https://schools.connectedu.in/site/login" class="btn btn-secondary">Login</a>
+                            <a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <a href="https://schools.connectedu.in/site/login" class="login-link">Login</a>
+                    <a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="../../index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="/blog/">Blog</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>UPI AutoPay for School Fees</span>
+            </nav>
+        </div>
+    </section>
+
+    <section class="privacy-hero">
+        <div class="container">
+            <h1>UPI AutoPay for School Fees: How Mandates Work, the ₹15,000 Limit and a Rollout Plan for Schools</h1>
+            <p class="blog-meta">3 Dec 2026 · Fees · ConnectEdu Team</p>
+            <div class="hero-actions">
+                <a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+                <a href="https://schools.connectedu.in/site/login" class="btn btn-secondary">School Login</a>
+            </div>
+        </div>
+    </section>
+<section class="privacy-content">
+<div class="privacy-container">
+
+<div class="privacy-section">
+
+<img src="../../assets/images/upi-autopay-school-fees.jpg" alt="Flat illustration of a parent beside a large phone showing a monthly fee calendar with ticked months and a repeat-payment icon, with coins flowing to a school building" style="width:100%;height:auto;border-radius:12px;margin-bottom:1.5rem;">
+
+<p>Every month the accounts office sends the same fee reminder to the same families, and every month a share of them pay late. Not because they can't pay, but because paying school fees is one more task that depends on someone remembering it.</p>
+<p>UPI AutoPay changes who has to remember. The parent approves a mandate once in their UPI app, and the fee is debited on the due date. Banks and UPI apps run it under rules set by the Reserve Bank of India (RBI) and NPCI. Those rules are good for parents and need some planning from the school, especially the ₹15,000 limit per debit.</p>
+<p>This guide covers how UPI AutoPay works for school fees, the rules that shape a fee mandate, what the ₹15,000 limit means for your instalment plan, fixed versus variable mandates, handling failed debits, and the questions to ask your payment gateway or ERP vendor before you switch it on.</p>
+
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-arrows-rotate"></i> What UPI AutoPay is, and how it differs from e-NACH and fee reminders</h2>
+<p>A <strong>mandate</strong> is a standing permission from the parent to collect a recurring payment. For school fees there are three common ways to collect regularly:</p>
+<table class="ai-table">
+<thead>
+<tr>
+<th>Method</th>
+<th>How the parent sets it up</th>
+<th>What happens on the due date</th>
+<th>Good for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UPI AutoPay</strong></td>
+<td>Approves a mandate in Google Pay, PhonePe, BHIM, Paytm or their bank's UPI app with their UPI PIN, once</td>
+<td>Debited automatically up to ₹15,000; above that the parent enters the UPI PIN on the day</td>
+<td>Monthly tuition instalments</td>
+</tr>
+<tr>
+<td><strong>e-NACH</strong></td>
+<td>Authorises a mandate on the bank account through net banking or debit card</td>
+<td>Debited from the bank account</td>
+<td>Larger, regular amounts; ask your bank or gateway about limits and setup time</td>
+</tr>
+<tr>
+<td><strong>Reminder + payment link</strong></td>
+<td>Nothing to set up</td>
+<td>Parent gets a reminder and pays by UPI, card or net banking</td>
+<td>Everyone, including families who do not want a mandate</td>
+</tr>
+</tbody>
+</table>
+<p>Card standing instructions also exist under the same RBI framework, but few schools use them for fees.</p>
+<p>AutoPay does not replace reminders. Some families will not sign a mandate, and some mandates will fail. You still need the reminder and payment link route. (More on that in <a href="https://connectedu.in/blog/reducing-fee-defaulters-with-reminders-and-upi/">reducing fee defaulters with reminders and UPI</a>.)</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-scale-balanced"></i> The rules that shape a school fee mandate</h2>
+<p>In April 2026 the RBI brought its e-mandate instructions together in one Master Direction, the <em>Digital Payments – E-mandate Framework, 2026</em> (21 April 2026). NPCI's UPI Consolidated Circular (18 September 2026) sets out how UPI AutoPay applies them. The parts that matter for a school:</p>
+<ul>
+<li><strong>One-time approval with authentication.</strong> The parent registers the mandate once and approves it with an additional factor of authentication, which on UPI is the UPI PIN.</li>
+<li><strong>A validity period.</strong> Every mandate states how long it lasts. The parent can change the end date or withdraw the mandate at any time. On UPI the maximum validity is 30 years.</li>
+<li><strong>Fixed or variable amount.</strong> A mandate can be for a fixed amount or a variable one. For a variable mandate, the parent's bank lets them set the maximum per debit.</li>
+<li><strong>Pre-debit notification, at least 24 hours ahead.</strong> Before each debit, the parent is told the merchant's name, the amount, the date and time of debit, the mandate reference and the reason.</li>
+<li><strong>Opt-out of a single debit or the whole mandate.</strong> The parent can skip one debit or cancel entirely. UPI apps also offer pause and unpause.</li>
+<li><strong>Post-debit notification.</strong> After each debit, the parent gets a confirmation that includes grievance redressal details.</li>
+<li><strong>₹15,000 per debit without extra authentication.</strong> Recurring debits up to ₹15,000 go through automatically. Above ₹15,000, the parent has to authenticate each debit. The higher ₹1,00,000 limit applies only to insurance premiums, mutual fund investments and credit card bill payments. School fees are not in that list.</li>
+<li><strong>No charge to the parent for the mandate facility.</strong> The RBI direction says customers must not be charged for using e-mandates. A gateway convenience fee on the payment is a separate question; see <a href="https://connectedu.in/blog/school-fee-payment-gateway-charges/">who pays the payment gateway charge on school fees</a>.</li>
+</ul>
+<p>None of this is a requirement on schools to offer AutoPay. CBSE's Circular 12/2026 encourages digital fee payments and ERP-linked recurring payments, but its wording is advisory (<a href="https://connectedu.in/blog/cbse-circular-digital-payments-school-fees/">our guide to that circular</a>).</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-indian-rupee-sign"></i> What the ₹15,000 limit means for your fee plan</h2>
+<p>The ₹15,000 limit matters more than any other rule when you plan a school fee mandate.</p>
+<p>If each instalment is ₹15,000 or less, AutoPay is fully automatic after the parent's one-time approval. If it is more, the parent has to open their UPI app and enter the PIN on the debit day. That still saves them typing in the amount and payee, but it is no longer hands-free, and a parent who misses the prompt is a late payer again.</p>
+<p>An illustrative example (not a recommendation on fee levels): a school charging ₹54,000 a year in tuition could collect</p>
+<ul>
+<li>₹4,500 a month for 12 months: automatic,</li>
+<li>₹13,500 a quarter for four quarters: automatic,</li>
+<li>₹27,000 a term for two terms: PIN needed on each debit day.</li>
+</ul>
+<p>So schools moving to AutoPay usually:</p>
+<ol>
+<li><strong>Put only the recurring tuition instalment on the mandate.</strong> Collect one-time charges such as admission, annual and exam fees through the normal payment link.</li>
+<li><strong>Move to monthly or quarterly instalments</strong> if term instalments go over ₹15,000. This is a policy decision for management, not just a setting.</li>
+<li><strong>Keep the instalment the same through the session</strong> where possible, so a fixed mandate works.</li>
+</ol>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-sliders"></i> Fixed or variable mandate?</h2>
+<p><strong>Fixed mandates</strong> suit tuition. Parents can see exactly what will leave their account and when, and there are no surprises.</p>
+<p><strong>Variable mandates</strong> (sometimes shown as "as presented") let the school collect a different amount each cycle, up to a maximum the parent agrees to. They can work for transport or activity fees that change, but parents are naturally more careful about approving them, and every variable debit needs a clear pre-debit message and an itemised receipt.</p>
+<p>Practical rules that save trouble later:</p>
+<ul>
+<li><strong>End the mandate with the academic session</strong>, for example 31 March or whenever your session closes. Fee revisions then come with a fresh mandate, and the parent re-approves the new amount instead of being surprised.</li>
+<li><strong>Don't fold arrears into a mandate.</strong> Clear old dues separately and keep the mandate for the current instalment.</li>
+<li><strong>Cancel the mandate when a student leaves.</strong> Make cancelling part of your transfer certificate and withdrawal checklist.</li>
+</ul>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-list-check"></i> A rollout plan for the school office</h2>
+<ol>
+<li><strong>Decide what goes on the mandate.</strong> Usually the tuition instalment only. Write down the amount for each class.</li>
+<li><strong>Talk to your payment gateway or bank first.</strong> AutoPay and e-NACH are offered by payment providers. Ask whether yours supports them for your merchant account, what it costs the school, and how settlement works.</li>
+<li><strong>Make it optional.</strong> Keep UPI, card and net banking payments open for every family. A mandate the parent was pushed into is the one they revoke.</li>
+<li><strong>Send a one-page parent note.</strong> Include the amount, the debit date, the mandate end date, that they will get a notice at least 24 hours before each debit, how to pause or cancel in their UPI app, and what happens if a debit fails.</li>
+<li><strong>Choose the debit date with care.</strong> Many families are paid around the start of the month. A debit date a few days after that tends to fail less often. The notice reaches parents a day before.</li>
+<li><strong>Plan for failed debits.</strong> A debit fails when the balance is short, the parent paused or revoked the mandate, or the bank declined it. Send the family the normal reminder and payment link that day. Decide in advance whether a late fee applies when a mandate debit fails, and write it into your <a href="https://connectedu.in/blog/school-late-fee-policy/">late fee policy</a>.</li>
+<li><strong>Reconcile each debit to a student.</strong> Every successful debit should mark that student's instalment as paid and issue a receipt. If the office has to match bank statements to students by hand, you have swapped a reminder problem for a spreadsheet problem.</li>
+<li><strong>Handle mid-year changes.</strong> Sibling concessions, a change of transport route and fee revisions can all change the amount. Decide who in the office updates or replaces the mandate, and who tells the parent.</li>
+<li><strong>Review after one cycle.</strong> Count how many families signed up, how many debits succeeded and how many failed, and why. Fix the parent note before the next cycle.</li>
+</ol>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-circle-question"></i> Questions to ask your payment gateway or ERP vendor</h2>
+<ul>
+<li>Do you support UPI AutoPay, e-NACH or both for school fees on our account? Which UPI apps can parents use?</li>
+<li>Can mandates be fixed or variable? Who sets the amount and the end date?</li>
+<li>Who sends the pre-debit notification, and can the school's own reminder go out alongside it?</li>
+<li>When a debit succeeds, is the student's instalment marked paid and a receipt issued automatically, or does someone reconcile by hand?</li>
+<li>When a debit fails, what does the office see, and how fast? Is the reason shown (balance, revoked, bank decline)?</li>
+<li>What does each mandate and each debit cost the school? Is any charge passed on to parents?</li>
+<li>When does the money settle in the school's bank account?</li>
+<li>What happens to the mandate when a student leaves or the session ends?</li>
+<li>Can we see, per class, which families are on AutoPay and which pay by link?</li>
+</ul>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-comments"></i> What parents will ask, and what to tell them</h2>
+<ul>
+<li><strong>"Can I stop it?"</strong> Yes. You can pause, skip a debit or cancel the mandate in your UPI app at any time.</li>
+<li><strong>"Will I know before money leaves my account?"</strong> Yes. Your bank or UPI app sends a notice at least 24 hours before each debit, with the amount and date.</li>
+<li><strong>"Do I pay extra for AutoPay?"</strong> RBI rules say banks cannot charge you for using the mandate facility. Tell parents plainly if the school passes on any gateway charge.</li>
+<li><strong>"What if my balance is short that day?"</strong> The debit fails. The school will send a payment link, and you can pay by UPI, card or net banking.</li>
+<li><strong>"Will I get a receipt?"</strong> Yes, the same receipt as any other fee payment. If you claim tuition fees under Section 80C, see our note on the <a href="https://connectedu.in/blog/school-fee-receipt-format-80c/">school fee receipt format</a>.</li>
+</ul>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-mobile-screen"></i> Where ConnectEdu fits</h2>
+<p>Whether or not a school uses mandates, the fee records behind them have to be right. ConnectEdu's fee module handles fee structures and instalments, online payment by UPI, cards and net banking, scheduled reminders and automatic receipts. Parents see their payment history in the ConnectEdu parent app. That covers the reminder and payment link route every school still needs alongside any mandate. See <a href="https://connectedu.in/blog/school-fee-management-software-india/">school fee management software</a> for the full module.</p>
+<p>ConnectEdu's audit log records edits to fee records, as well as marks, attendance and student details, so when an instalment is changed you can see who changed it and when. More in <a href="https://connectedu.in/blog/school-erp-audit-log-marks-fees-attendance/">who changed this mark?</a></p>
+<p>Principals and accounts heads can ask the Admin AI Agent questions such as "How much fee is pending for Class 8?" or "What was fee collection this week?" in any language, with answers in English. Answers come from live school data via secure database queries. Today the agent searches and answers. It does not send reminders or take actions.</p>
+<p>If UPI AutoPay or e-NACH mandates are part of your plan, ask us on the demo call what is supported for your school today.</p>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-circle-question"></i> Frequently asked questions</h2>
+<div class="faq-block">
+<h3>Can schools use UPI AutoPay for fees?</h3>
+<p>Yes. UPI AutoPay works for recurring payments to any merchant whose payment provider supports it. The school (through its payment gateway or bank) sends a mandate request, the parent approves it once with their UPI PIN, and the fee is debited on each due date.</p>
+</div>
+<div class="faq-block">
+<h3>What is the UPI AutoPay limit for school fees?</h3>
+<p>Recurring debits up to ₹15,000 go through without the parent entering their UPI PIN again. Above ₹15,000, the parent must authenticate each debit. The higher ₹1,00,000 limit applies only to insurance premiums, mutual funds and credit card bills, not school fees.</p>
+</div>
+<div class="faq-block">
+<h3>Can parents cancel a school fee AutoPay mandate?</h3>
+<p>Yes. Parents can pause, skip a single debit or revoke the mandate at any time in their UPI app. The school should keep the reminder and payment link route open for anyone who does.</p>
+</div>
+<div class="faq-block">
+<h3>Do parents get notified before the fee is debited?</h3>
+<p>Yes. Under the RBI e-mandate framework, the bank or UPI app must send a pre-debit notification at least 24 hours before each debit, with the merchant name, amount, date and mandate reference, and a confirmation after the debit.</p>
+</div>
+<div class="faq-block">
+<h3>Is UPI AutoPay mandatory for schools?</h3>
+<p>No. Neither the RBI nor CBSE requires schools to offer AutoPay. CBSE's Circular 12/2026 encourages digital and ERP-linked recurring payments in advisory terms. Offer AutoPay as an option alongside UPI, card and net banking payments.</p>
+</div>
+</div>
+
+<div class="privacy-section">
+<h2><i class="fas fa-book"></i> Sources</h2>
+<ul>
+<li>Reserve Bank of India, Master Direction "Digital Payments – E-mandate Framework, 2026", RBI/DPSS/2026-27/396, 21 April 2026: <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374">rbi.org.in</a></li>
+<li>NPCI, UPI Consolidated Circular, Version 1.0, section 14 (UPI AutoPay), 18 September 2026: <a href="https://www.npci.org.in/uploads/UPI_Consolidated_Circular_0641e910f7.pdf">npci.org.in</a></li>
+<li>NPCI, UPI AutoPay product page, accessed 3 December 2026: <a href="https://www.npci.org.in/product/autopay">npci.org.in/product/autopay</a></li>
+<li>Google Pay Help, "About AutoPay in Google Pay", accessed 3 December 2026: <a href="https://support.google.com/pay/india/answer/10452280?hl=en">support.google.com</a></li>
+<li>The Financial Express, "RBI eases e-mandate rules: Rs 15,000 cap for digital payments without OTP", April 2026: <a href="https://www.financialexpress.com/business/news-rbi-eases-e-mandate-rules-recurring-payments-up-to-rs-15000-can-be-done-without-otp-pre-and-post-debit-alerts-remain-mandatory-4214431/">financialexpress.com</a></li>
+<li>CBSE Circular No. 12/2026 on digital payments, 30 September 2026, as summarised in our <a href="https://connectedu.in/blog/cbse-circular-digital-payments-school-fees/">CBSE digital payments guide</a></li>
+</ul>
+</div>
+
+<div class="privacy-section ai-cta">
+<h2><i class="fas fa-handshake"></i> Talk to ConnectEdu</h2>
+<p>Bring your fee structure and instalment plan, and we will show you fee collection, reminders, receipts and parent payment history in ConnectEdu with your numbers. Book a 30-minute ConnectEdu demo, or log in if your school already uses ConnectEdu.</p>
+<p><em>By ConnectEdu Team</em></p>
+<div class="hero-actions">
+<a href="https://calendly.com/mslabba-turgut/connectedu-school-demo" class="btn btn-primary book-demo-btn">Book a Demo</a>
+<a href="https://schools.connectedu.in/site/login" class="btn btn-secondary">School Login</a>
+</div>
+</div>
+
+            <a href="/blog/" class="back-to-home"><i class="fas fa-arrow-left"></i> Back to Blog</a>
+
+        
+
+        </div>
+    </section>
+
+
+<footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h4>Connectedu</h4>
+                    <p>Revolutionizing school management and bridging parent-classroom connections through advanced real-time SaaS technology.</p>
+                    <div class="footer-app-badges">
+                        <a href="https://play.google.com/store/apps/details?id=com.mslabba.connecteduapp" target="_blank" rel="noopener" class="footer-app-btn" title="Download on Google Play">
+                            <i class="fa-brands fa-google-play"></i>
+                            <span>Google Play</span>
+                        </a>
+                        <a href="https://apps.apple.com/us/app/connectedu-inray/id6800581730" target="_blank" rel="noopener" class="footer-app-btn" title="Download on App Store">
+                            <i class="fa-brands fa-apple"></i>
+                            <span>App Store</span>
+                        </a>
+                    </div>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Features</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../index.html#features">Smart Attendance</a></li>
+                        <li class="footer-link"><a href="../../index.html#features">Bus Tracking</a></li>
+                        <li class="footer-link"><a href="../../index.html#features">Digital Ledger Fees</a></li>
+                        <li class="footer-link"><a href="../../index.html#features">AI Automation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Solutions</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../index.html#solutions">For Principals</a></li>
+                        <li class="footer-link"><a href="../../index.html#solutions">For Administrators</a></li>
+                        <li class="footer-link"><a href="../../index.html#solutions">For Teachers</a></li>
+                        <li class="footer-link"><a href="../../index.html#solutions">For Parents</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Pricing</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../index.html#pricing">Annual Plans</a></li>
+                        <li class="footer-link"><a href="../../index.html#pricing">Onboarding Support</a></li>
+                        <li class="footer-link"><a href="../../index.html#pricing">Custom Setup</a></li>
+                        <li class="footer-link"><a href="../../index.html#pricing">Addons</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-column-title">Resources</h5>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="../../admin-ai-agent-for-schools.html">Admin AI Agent</a></li>
+                        <li class="footer-link"><a href="/blog/">Blog</a></li>
+                        <li class="footer-link"><a href="../../index.html#resources">Knowledge Base</a></li>
+                        <li class="footer-link"><a href="../../index.html#resources">Video Walkthroughs</a></li>
+                        <li class="footer-link"><a href="../../index.html#resources">Platform Status</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Connectedu. A product of <a href="https://inraylabs.com" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">INRAY LABS PRIVATE LIMITED</a> (CIN: U62099KL2026PTC104994). All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="../../privacy-policy.html">Privacy Policy</a>
+                    <a href="../../terms-conditions.html">Terms & Conditions</a>
+                    <a href="../../refund-policy.html">Cancellation & Refund Policy</a>
+                    <a href="../../delivery-policy.html">Shipping & Delivery Policy</a>
+                    <a href="../../contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="contact-modal" id="contactSalesModal">
+        <div class="contact-modal-content glass-card">
+            <button class="contact-modal-close" aria-label="Close contact modal">&times;</button>
+            <div class="contact-modal-header">
+                <h3>Talk to our Sales Team</h3>
+                <p>Learn how Connectedu can transform parent communication and school administration.</p>
+            </div>
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-sales-form">
+                <input type="hidden" name="access_key" value="e6c00b1f-b590-4d88-9fe9-2616c56c2914">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                <div class="form-grid">
+                    <div class="form-group-v2">
+                        <label for="salesName">Contact Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="salesName" name="name" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+                    <div class="form-group-v2">
+                        <label for="salesEmail">Work Email</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="salesEmail" name="email" placeholder="principal@yourschool.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group-v2">
+                        <label for="salesPhone">Phone Number</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="salesPhone" name="phone" placeholder="e.g. +91 98765 43210" required>
+                        </div>
+                    </div>
+                    <div class="form-group-v2">
+                        <label for="salesSchool">School Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-school"></i>
+                            <input type="text" id="salesSchool" name="school_name" placeholder="e.g. Greenfield Public School" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group-v2 full-width">
+                    <label for="salesMessage">Tell us about your school</label>
+                    <div class="input-wrapper textarea-wrapper">
+                        <i class="fa-solid fa-comment-dots"></i>
+                        <textarea id="salesMessage" name="message" rows="4" placeholder="How many students do you manage? What specific features (fees, attendance, bus tracking) are you looking to optimize?" required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary submit-sales-btn">
+                    <span>Send Inquiry</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <script src="../../assets/js/app-v2.js"></script>
+    <script>
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('.privacy-section').forEach((section, index) => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            section.style.transitionDelay = `${index * 0.08}s`;
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
